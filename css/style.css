@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background: #E9CAD1;
+}
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #CE1842;
+}
+
+header {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px rgba(179, 13, 156, 0.1);
+}
+input{
+    flex: 1;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: 2px solid #2A4421;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+button.add{
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: bold;
+    background: #6EA85A;
+    border: #CE1842 2px solid;
+    box-shadow: 5px 5px 10px rgba(206, 30, 24, 0.2);
+    border-radius: 4px;
+    cursor: pointer;
+}
+main{
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px rgba(179, 13, 156, 0.1);
+}
+
+.item, .itemClicado{
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    box-shadow: 5px 10px 20px rgba(187, 15, 144, 0.1);
+    margin-bottom: 2%;
+}
+.itemClicado{
+    background: #ffcad7;
+    border-radius: 8px;
+}
+.itemClicado .item-nome{
+    text-decoration: line-through;
+    color: #6EA85A;
+}
+.item-icone{
+    flex: 20%;
+   /* border: red solid 2px;*/
+    text-align: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.item-nome{
+    flex: 55%;
+   /* border: rgb(255, 0, 221) solid 2px;*/
+    font-size: 25px;
+    font-weight: bold;
+}
+.item-botao{
+    flex: 25%;
+    /*border: rgb(0, 38, 255) solid 2px;*/
+}
+.delete{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+
+
